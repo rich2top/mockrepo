@@ -1,4 +1,4 @@
-# RCCG Region 49 Mock Quiz
+# RCCG Region 46 Mock Quiz
 
 This is a separate mock-quiz app cloned from the main project so participants can
 practice before the real session.
